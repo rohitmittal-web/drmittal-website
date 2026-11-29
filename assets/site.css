@@ -220,3 +220,7 @@ footer p{max-width:72ch;margin-top:22px;font-size:.86rem;color:#9FB0C3}
 .footgrid h2{font-family:var(--body);font-size:.72rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin-bottom:14px}
 .footgrid ul{flex-direction:column;gap:8px}
 [aria-current="page"]{color:var(--gold)!important}
+
+/* refinements after device testing */
+.hero .btn{padding:13px 22px;letter-spacing:.12em}
+.crumbs ol{margin-bottom:36px}
